@@ -1,8 +1,8 @@
 # OpenFOAM HPC / Slurm toolkit
 
-These are the gist of the scripts I used to run my simulations for two individual projects,
-which resulted in the papers **[1]** and **[2]** below. They cover the parallel run, the
-scaling study, and the parameter sweeps — cleaned up a bit so they're easy to reuse.
+These are the core scripts I used to run my simulations for two separate projects, which
+resulted in the papers **[1]** and **[2]** below. They cover the parallel run, the scaling
+study, and the parameter sweeps.
 
 **Reference papers**
 
