@@ -21,20 +21,8 @@ The scripts are solver-agnostic: set `SOLVER` to whatever binary your case uses.
 > (module name, partition, account, cores/node) is cluster-specific — set those once and the
 > rest works unchanged.
 
----
 
-## Files
 
-| File | Purpose |
-|------|---------|
-| `run_openfoam.slurm`        | Production parallel run: decompose → (renumber) → `solver -parallel` → reconstruct. |
-| `make_decomposeParDict.sh`  | Generate `system/decomposeParDict` for N ranks (scotch / hierarchical / kahip). |
-| `bench.slurm`               | One strong-scaling data point: fixed steps on N ranks, appends timing to CSV. |
-| `submit_scaling.sh`         | Submit a scaling sweep (one clean allocation per core count). |
-| `analyze_scaling.py`        | Speedup, parallel efficiency, recommended core count, and a plot. |
-| `submit_param_sweep.sh`     | Scenario study: vary one dictionary entry across values as a Slurm array. |
-
----
 
 ## 1. Run a single case in parallel
 
